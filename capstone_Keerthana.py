@@ -1,15 +1,37 @@
 
 """
 ISM2411 Capstone — IT Help Desk Analysis
-Author: Your Name
+Author: Keerthana Pallela
 
-Dataset: IT Help Desk Tickets
+Data: 12/6/2026
 """
+# ===================================================================
+#  Business Questions - 
+# ===================================================================
+# 1. Which ticket category cost the company the most in credits, and was it the same for every client size? 
+
+# 2. How much lower is client satisfaction when the company misses a deadline? 
+
+# 3. How did ticket volume change from month to month, and which month was furthest above the average? 
+
+# 4. How do Enterprise clients differ from Small clients in average bill per ticket and credit rate? 
+
+# ===================================================================
+#  AI Disclosure: 
+# ===================================================================
+
 
 import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sns
 
+# ===================================================================
+#  1. Load
+# ===================================================================
+
+DATA_FILE = "data/capstone_it_helpdesk.csv"
 df = pd.read_csv("data/capstone_it_helpdesk.csv")   # your dataset's file name
-print(df.shape)
+print("Raw shape:", df.shape)
 print(df.head())
 df.info()
 print(df.isnull().sum())
@@ -52,3 +74,10 @@ print(df.describe())
 # 9. 702 tickets (about 14%) have no satisfaction score, possibly because the client skipped the survey. This matters because 
 #    guessing the scores could give a false picture of how happy clients are. Just leave them blank and make sure to average only 
 #    the actual answers.
+
+
+
+# ===================================================================
+#  2. Cleaning Data - 
+# ===================================================================
+
