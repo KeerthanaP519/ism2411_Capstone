@@ -6,7 +6,7 @@ Author: Keerthana Pallela
 Data: 12/6/2026
 """
 # ===================================================================
-#  Business Questions - 
+#  Business Questions 
 # ===================================================================
 # 1. Which ticket category cost the company the most in credits, and was it the same for every client size? 
 
