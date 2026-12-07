@@ -26,3 +26,17 @@ python capstone_Keerthana.py
 
 
 ## AI Disclosure
+AI USE: Explainer
+* Asked about Git/GitHub errors and project directory structure.
+* Asked how plt.show() and figure handling affect chart display.
+
+AI USE: Debugger
+* Helped troubleshoot Git push errors caused by project directory structure.
+* Helped troubleshoot chart-display errors when moving between business questions.
+
+AI USE: Generator
+* Repetitive plotting syntax: Used ChatGPT to help generate repetitive plotting code, including displaying grouped data, adding labels, and formatting chart elements. I selected the variables, comparisons, and analytical results.
+* Pandas code structure: Used ChatGPT to help generate basic pandas syntax and code structures for organizing and displaying analysis results. I made the data-cleaning decisions, selected the business questions, and determined how to interpret the results.
+*Saving charts using ChatGPT to help with the syntax for saving completed charts as PNG files using `plt.savefig()`, including specifying file paths, image resolution.
+
+All generated code was reviewed and tested. I made sure I understood the code used in my submission.
