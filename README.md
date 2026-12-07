@@ -1,7 +1,7 @@
 # ISM2411 Capstone 
 Business Data Analysis Capstone - IT Help Desk Tickets
 
-# Capstone video link - 
+# Capstone video link - https://youtu.be/4cFcgUD4MO0?is=v-m1JbVpYfTNprxW
 
 # Project Overview (how the code runs) 
 -Install Python 3.10 or newer, then install the package: 'pip install pandas numpy matplotlib seaborn'
